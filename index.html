@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>패치잉글리시 · 대전 성인 영어회화</title>
+<meta name="claude:search" content="대전 월평동 성인 영어회화 학원 패치잉글리시의 홈페이지 시안입니다. 미드 장면으로 배우는 소규모 수업, 수업료, 수강생 후기, 외국인 언어교환 모임, 소식, 찾아오는 길을 메뉴로 넘겨 보고 카카오톡으로 무료 체험을 신청합니다. 노랑·분홍·파랑 꿰맨 조각 디자인에 사진과 짧은 영상이 많은 학원 사이트입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--y:#FFE200;--p:#F4AFC3;--b:#00A1E9;--k:#231815;--kk:#FEE500;
+--bg:light-dark(#ffffff,#15110f);--bg2:light-dark(#f7f4ee,#211b18);--ink:light-dark(#231815,#f4efe9);--mut:light-dark(#5d524c,#bdb2aa);--line:light-dark(#e6dfd6,#3a312c);--card:light-dark(#ffffff,#1d1815)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{line-height:1.12;margin:0 0 .4em;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4.2vw,46px);font-weight:900}
+h3{font-size:20px;font-weight:800}
+p{margin:0 0 1em}
+.en{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.band{padding:clamp(56px,8vw,110px) 0}
+.alt{background:var(--bg2)}
+.yel{background:var(--y);color:var(--k)}
+.ink{background:var(--k);color:#fff}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:640px}
+.yel .lead,.yel .mut{color:#4a3e37}.ink .lead,.ink .mut{color:#d9d0c8}
+.mut{color:var(--mut)}
+.tag{display:inline-block;font:900 clamp(17px,2vw,24px)/1 Montserrat,"Noto Sans KR",sans-serif;padding:13px 20px;border-radius:12px;position:relative;transform:rotate(-1.5deg);box-shadow:0 5px 0 rgba(0,0,0,.18);background:light-dark(#231815,#FFE200);color:light-dark(#FFE200,#231815);margin-bottom:16px}
+.tag:before{content:"";position:absolute;inset:4px;border:2px dashed currentColor;opacity:.5;border-radius:8px;pointer-events:none}
+.yel .tag{background:var(--k);color:var(--y)}.ink .tag{background:var(--y);color:var(--k)}
+
+/* top */
+.ann{background:var(--k);color:#fff;font-size:14px;text-align:center;padding:9px 16px}
+.ann a{color:var(--y);font-weight:700;text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo img{height:34px;width:auto}
+.logo span{font:900 19px/1 Montserrat,sans-serif;letter-spacing:.01em}
+.logo b{color:var(--b)}.logo i{font-style:normal;color:#e87fa0}
+.menu{display:flex;gap:4px;margin-left:auto}
+.menu a{text-decoration:none;font-weight:700;font-size:15px;padding:10px 11px;border-radius:10px;white-space:nowrap}
+.menu a:hover{background:var(--bg2)}
+.menu a.on{background:var(--y);color:var(--k)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:800;font-size:16px;text-decoration:none;border:2px solid var(--k);cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.kk{background:var(--kk);color:#191600;border-color:#191600}
+.btn.dark{background:var(--k);color:#fff}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.btn.sm{min-height:42px;padding:0 16px;font-size:15px}
+.nav .btn{flex:none}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:12px;border:2px solid var(--ink);background:none;color:var(--ink);font-size:22px;cursor:pointer}
+@media(max-width:1180px){.menu{display:none;position:absolute;left:0;right:0;top:68px;background:var(--bg);flex-direction:column;padding:10px 16px 20px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(0,0,0,.08)}
+.menu.open{display:flex}.menu a{padding:14px 12px;font-size:17px}.burger{display:block}.nav>.btn{display:none}}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+
+/* pages */
+.page{display:none}.page.on{display:block;animation:fi .35s ease}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#111}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.25) 40%,rgba(0,0,0,.78) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,7vw,80px);width:100%}
+.hero h1{font-size:clamp(40px,6.6vw,84px);font-weight:900;margin-bottom:.35em;line-height:1.28;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero h1 em{font-style:normal;background:var(--y);color:var(--k);padding:.02em .14em;border-radius:.12em;text-shadow:none;display:inline-block;line-height:1.1;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p{font-size:clamp(17px,1.8vw,21px);max-width:620px;color:#f1ece6}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero .btn.line{color:#fff}
+.hero .slog{display:inline-block;font:900 clamp(19px,2.3vw,28px)/1.2 "Noto Sans KR",sans-serif;color:var(--y);margin:0 0 14px;letter-spacing:-.01em;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.hero .loc{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.95);color:#231815;font:800 clamp(14px,1.4vw,17px)/1.2 "Noto Sans KR",sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.25)}.hero .loc .pin{font-size:1em}
+.hero .slog{display:block}
+.where2{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:#e6ded6}
+.where{font-weight:700;font-size:15px;margin-bottom:14px;display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);padding:7px 14px;border-radius:99px}
+
+/* stitched patches */
+.patch{display:inline-block;font:900 clamp(15px,1.6vw,20px)/1 Montserrat,sans-serif;padding:12px 16px;border-radius:10px;color:var(--k);position:relative;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.patch:before{content:"";position:absolute;inset:5px;border:2px dashed rgba(35,24,21,.55);border-radius:6px;pointer-events:none}
+.patch.y{background:var(--y)}.patch.p{background:var(--p)}.patch.b{background:var(--b);color:var(--k)}.patch.w{background:#fff}
+.stk{position:absolute;right:clamp(16px,5vw,80px);top:clamp(20px,6vw,70px);z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.stk .patch:nth-child(1){transform:rotate(-6deg)}.stk .patch:nth-child(2){transform:rotate(4deg)}.stk .patch:nth-child(3){transform:rotate(-3deg)}
+@media(max-width:700px){.stk{display:none}}
+
+/* facts strip */
+.facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:2px solid var(--k);border-bottom:2px solid var(--k)}
+.facts div{padding:22px 20px;border-right:2px solid var(--k)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:900 clamp(30px,3.4vw,44px)/1.05 Montserrat,"Noto Sans KR",sans-serif;margin-bottom:6px;letter-spacing:-.02em}
+.facts span{font-size:clamp(15px,1.3vw,17px);font-weight:800}
+@media(max-width:900px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div{border-bottom:2px solid var(--k)}.facts div:nth-child(2n){border-right:0}.facts div:last-child{grid-column:span 2;border-bottom:0}}
+
+/* grids */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);align-items:center}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.g5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.g2,.g3{grid-template-columns:minmax(0,1fr)}.g5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.head .lead{margin:0}
+.card{background:var(--card);border:2px solid var(--k);border-radius:20px;padding:24px;box-shadow:6px 6px 0 var(--k)}
+:root[data-theme=dark] .card{border-color:#5a4d46;box-shadow:6px 6px 0 #000}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card{border-color:#5a4d46;box-shadow:6px 6px 0 #000}}
+.yel .card,.ink .card{color:var(--k);background:#fff;border-color:var(--k);box-shadow:6px 6px 0 var(--k)}
+
+/* PATCH letters */
+.lt{border-radius:20px;padding:22px 18px 20px;color:var(--k);min-height:220px;display:flex;flex-direction:column;border:2px solid var(--k)}
+.lt .L{font:900 64px/1 Montserrat,sans-serif}
+.lt h3{font:800 18px/1.2 Montserrat,sans-serif;margin:8px 0 8px}
+.lt p{font-size:15px;margin:0;line-height:1.55}
+.lt:nth-child(1){background:var(--y)}.lt:nth-child(2){background:var(--p)}.lt:nth-child(3){background:var(--b)}.lt:nth-child(4){background:#fff}.lt:nth-child(5){background:var(--y)}
+
+/* photos */
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(130px,16vw,220px);gap:10px}
+.mosaic figure{margin:0;border-radius:16px;overflow:hidden;position:relative;background:#ddd}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mosaic figure:hover img{transform:scale(1.04)}
+.mosaic figcaption{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.62);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px}
+.mosaic .w2{grid-column:span 2}.mosaic .h2{grid-row:span 2}
+@media(max-width:700px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* scroller */
+.scr{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin}
+.scr>*{scroll-snap-align:start;flex:none}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;font-size:20px;cursor:pointer}
+
+/* reviews */
+.rv{width:min(360px,82vw);background:#fff;color:var(--k);border:2px solid var(--k);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.rv q{font-size:16px;line-height:1.65;quotes:none}
+.rv .who{margin-top:auto;display:flex;justify-content:space-between;font-size:13px;color:#6b5f58;font-weight:600}
+.stars{font:900 44px/0.6 Montserrat,sans-serif;color:var(--b);height:22px}
+.rvgrid{columns:3 300px;column-gap:18px}
+.rvgrid .rv{width:auto;break-inside:avoid;margin-bottom:18px;display:flex}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips button{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 15px "Noto Sans KR",sans-serif;cursor:pointer}
+.chips button.on{background:var(--k);color:var(--y);border-color:var(--k)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:#fff;color:var(--k);border:2px solid var(--k);border-radius:99px;padding:6px 14px;font-weight:700;font-size:14px}
+
+/* shorts */
+.sh{width:min(240px,62vw);border-radius:22px;overflow:hidden;position:relative;background:#000;aspect-ratio:9/16;text-decoration:none;color:#fff;border:3px solid var(--k)}
+.sh video,.sh img{width:100%;height:100%;object-fit:cover}
+.sh span{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700;font-size:15px;line-height:1.35}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps div{border-top:6px solid var(--k);padding-top:14px}
+.steps b{display:block;font:900 15px Montserrat,sans-serif;margin-bottom:6px;color:var(--b)}
+.yel .steps b{color:var(--k)}
+@media(max-width:800px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* price */
+.ptype{border:2px solid var(--k);border-radius:20px;overflow:hidden;background:var(--card)}
+.ptype>h3{margin:0;padding:16px 20px;color:#fff;font-size:19px}
+.ptype.a>h3{background:#1446b8}.ptype.b>h3{background:#00a862}
+.prow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.2fr) minmax(0,1fr);gap:8px;padding:14px 20px;border-top:1px solid var(--line);align-items:center;font-size:15px}
+.prow.h{font-size:13px;color:var(--mut);font-weight:700;border-top:0;padding-bottom:6px}
+.prow .won{font:800 19px Montserrat,"Noto Sans KR",sans-serif;color:#e8304a}
+.prow .hr{font-size:14px;color:var(--mut);text-align:right}.prow.h span:last-child{text-align:right}.prow small{font-size:13px;white-space:nowrap}
+@media(max-width:480px){.prow{padding:12px 14px}.prow .won{font-size:17px}.prow small{display:block}}
+.disc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.disc div{background:var(--y);color:var(--k);border-radius:16px;padding:16px 18px;border:2px solid var(--k)}
+.disc b{display:block;font:900 26px Montserrat,"Noto Sans KR",sans-serif}
+@media(max-width:700px){.disc{grid-template-columns:minmax(0,1fr)}}
+.ref{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:14px;overflow:hidden}
+.ref td,.ref th{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.ref th{background:var(--bg2);font-size:14px}
+
+/* faq */
+details{border-bottom:2px solid var(--line);padding:4px 0}
+summary{cursor:pointer;list-style:none;font-weight:800;font-size:17px;padding:16px 40px 16px 0;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:6px;top:10px;font:900 26px Montserrat,sans-serif;color:var(--b)}
+details[open] summary:after{content:"−"}
+details p{color:var(--mut);margin:0 0 18px}
+
+/* news */
+.nw{border-radius:20px;overflow:hidden;border:2px solid var(--k);background:var(--card);display:flex;flex-direction:column;text-decoration:none}
+.nw .im{aspect-ratio:16/10;background:var(--y);overflow:hidden;position:relative}
+.nw .im img{width:100%;height:100%;object-fit:cover}
+.nw .bd{padding:18px 20px 22px}
+.nw small{font-weight:700;color:var(--b);font-size:13px}
+.nw h3{margin:6px 0 8px}
+.nw p{font-size:15px;color:var(--mut);margin:0}
+.gymart{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:22px;gap:8px;background:var(--k)}
+
+/* coach */
+.coach img{border-radius:24px;border:3px solid var(--k);aspect-ratio:4/5;object-fit:cover;width:100%}
+.quote{font-size:clamp(22px,2.6vw,30px);font-weight:800;line-height:1.4;margin-bottom:20px}
+ul.ck{list-style:none;padding:0;margin:0 0 20px}
+ul.ck li{padding:8px 0 8px 30px;position:relative}
+ul.ck li:before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:3px;background:var(--b);transform:rotate(45deg)}
+
+/* cta */
+.cta{background:var(--y);color:var(--k);border-radius:28px;padding:clamp(28px,5vw,56px);border:3px solid var(--k);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center}
+.cta h2{margin-bottom:.3em}
+@media(max-width:800px){.cta{grid-template-columns:minmax(0,1fr)}}
+.flow{display:grid;gap:10px}
+.flow div{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid var(--k);border-radius:14px;padding:12px 16px;font-weight:700}
+.flow i{font:900 15px Montserrat,sans-serif;font-style:normal;width:32px;height:32px;border-radius:50%;background:var(--k);color:var(--y);display:grid;place-items:center;flex:none}
+
+/* films */
+.fm{width:min(380px,80vw);border-radius:18px;overflow:hidden;position:relative;background:#000;aspect-ratio:16/9;border:3px solid #fff;cursor:pointer;padding:0;color:#fff;font:inherit;text-align:left;display:block}
+.fm video{width:100%;height:100%;object-fit:cover}
+.fm span{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:800;font-size:16px}
+.fm span small{display:block;font:700 12px Montserrat,sans-serif;color:var(--y)}
+.fm:after{content:"▶";position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font-size:15px}
+a.fm{text-decoration:none}
+.hw{width:min(320px,80vw);background:#fff;border:2px solid var(--k);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;color:#231815}.hw h3{color:#231815}
+.hw .im{aspect-ratio:4/3;background:#f3efe8;overflow:hidden;border-bottom:2px solid var(--k)}
+.hw .im{position:relative}.hw .im:after{content:"🔒 전체 자료는 체험 수업에서";position:absolute;left:50%;bottom:14px;transform:translateX(-50%);white-space:nowrap;background:rgba(35,24,21,.85);color:#fff;font:700 12.5px "Noto Sans KR",sans-serif;padding:6px 12px;border-radius:999px}
+.hw .im.op:after{display:none}
+.hw .im img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.hw .bd{padding:14px 16px 16px}.hw small{font:800 12px Montserrat,"Noto Sans KR",sans-serif;color:var(--p);letter-spacing:.04em}
+.hw h3{margin:4px 0 6px;font-size:18px}.hw p{margin:0;font-size:14.5px;color:#4a3e37;line-height:1.55}
+.hwg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.hwg .hw{width:auto}
+@media(max-width:900px){.hwg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hwg{grid-template-columns:minmax(0,1fr)}}
+.hwn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 26px}
+.hwn div{border:1.5px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:16px;padding:14px 18px;background:transparent}
+.hwn b{display:block;font:600 clamp(24px,2.6vw,32px)/1.1 Montserrat,"Noto Sans KR",sans-serif;letter-spacing:-.01em;opacity:.85}.hwn span{font-weight:600;opacity:.75}
+.hwn span{font-weight:800;font-size:14.5px}
+@media(max-width:700px){.hwn{gap:8px}.hwn div{padding:12px 10px}.hwn b{font-size:21px}.hwn span{font-size:12px;display:block;margin-top:4px;line-height:1.35}}
+.facts i{display:block;font-style:normal;font-size:12.5px;font-weight:600;color:#4a3e37;margin-top:3px}
+.vals{list-style:none;padding:0;margin:22px 0 18px;display:grid;gap:12px}
+.vals li{border-left:5px solid var(--y);padding:4px 0 4px 16px;line-height:1.6}.vals b{display:block;font:900 20px/1.2 "Noto Sans KR",sans-serif;margin-bottom:4px;letter-spacing:.02em}
+.sig{font-weight:800;margin:0 0 18px}.sig:before{content:"— "}
+@media(prefers-color-scheme:dark){.btn.dark{background:#FFE200;color:#231815}}
+.films.sw2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.swp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:14px}.swp img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+@media(max-width:700px){.swp{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.films{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.films .fm{width:auto}
+@media(max-width:900px){.films{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.films,.films.sw2{grid-template-columns:minmax(0,1fr)}}
+.modal{position:fixed;inset:0;z-index:90;background:rgba(10,8,7,.88);display:none;place-items:center;padding:20px}
+.modal.on{display:grid}
+.modal video{width:min(1100px,100%);max-height:80vh;border-radius:14px;background:#000}
+.modal .x{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:var(--y);color:var(--k);font-size:22px;font-weight:900;cursor:pointer}
+.modal p{color:#fff;font-weight:800;margin:12px 0 0;text-align:center}
+/* switch */
+.dg{background:#ff6f0f;color:#fff;border-color:#7a2c00}
+
+/* visit */
+.mapcard{border-radius:24px;overflow:hidden;border:3px solid var(--k);background:var(--card)}
+.mapcard img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.mapcard .bd{padding:22px}
+.info{display:grid;gap:14px}
+.info div{display:grid;grid-template-columns:90px minmax(0,1fr);gap:10px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.info b{font-weight:800}
+
+/* footer */
+footer{background:var(--k);color:#d9d0c8;padding:56px 0 120px;font-size:14px}
+footer .fl{font:900 26px Montserrat,sans-serif;color:#fff;margin-bottom:6px}
+footer .fl b{color:var(--y)}
+footer a{color:#fff}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+@media(max-width:800px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+footer nav a{display:block;text-decoration:none;padding:5px 0}
+
+/* floating */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;border-radius:99px;box-shadow:0 8px 20px rgba(0,0,0,.25);border:2px solid #191600}
+.fab .k{background:var(--kk);color:#191600;padding:14px 20px;font-size:16px}
+.fab .s{width:48px;height:48px;justify-content:center;background:#fff;color:var(--k);font:800 12px Montserrat,sans-serif}
+.kdot{width:22px;height:22px;border-radius:50%;background:#191600;display:grid;place-items:center}
+.kdot:after{content:"";width:12px;height:9px;background:var(--kk);border-radius:50%}
+@media(max-width:600px){.fab .s{display:none}.fab .k{padding:13px 18px}}
+.note{font-size:13px;color:var(--mut)}
+.yel .note,.cta .note{color:#5a4d44}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="ann">2027년 1월, <b>PATCH ENGLISH GYM</b>이 열려요 · 1월 17일까지 오픈 짐 무료 체험 <a href="#news">자세히 보기 →</a></div>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#home" aria-label="패치잉글리시 홈"><img src="a/wordmark.png" alt="PATCH ENGLISH" width="234" height="34"></a>
+  <nav class="menu" id="menu">
+   <a href="#about">패치 소개</a>
+   <a href="#class">수업·수업료</a>
+   <a href="#drama">드라마로 배우기</a>
+   <a href="#reviews">후기</a>
+   <a href="#switch">S'WITH'CH</a>
+   <a href="#news">소식</a>
+   <a href="#visit">오시는 길</a>
+   <a href="#korean" class="en" style="font-family:Montserrat,sans-serif">PATCHKOREAN</a>
+  </nav>
+  <a class="btn kk sm" href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener">무료 체험 신청</a>
+  <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+ </div>
+</header>
+
+<main>
+
+<!-- ============ HOME ============ -->
+<section class="page" data-page="home">
+ <div class="hero">
+  <img class="poster" src="a/hero3.jpg" alt="">
+  <video id="heroV" src="a/hero3.mp4" poster="a/hero3.jpg" autoplay muted loop playsinline></video>
+  <div class="stk" aria-hidden="true"><span class="patch y">PATCH YOUR ENGLISH</span><span class="patch p">CHANGE YOUR STORY</span><span class="patch b">DAEJEON · SINCE 2025</span></div>
+  <div class="wrap">
+   <p class="loc"><span class="pin" aria-hidden="true">📍</span>대전 월평동 · 갈마역 도보 5분 · 소규모 영어회화</p>
+   <p class="slog">내일을 바꾸는, 영어 한 조각</p>
+   <h1>미드 속 그 대사,<br><em>내 입에서</em> 나오게.</h1>
+   <p>드라마 장면으로 듣고, 배우처럼 따라 말하고, 외국인 친구들과 직접 써 보는 영어.</p>
+   <div class="row">
+    <a class="btn kk" href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener"><span class="kdot"></span>카톡으로 무료 체험 신청</a>
+    <a class="btn line" href="#class">수업·수업료 보기</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="yel">
+  <div class="wrap">
+   <div class="facts">
+    <div><b>40+</b><span>미드로 배우는 수업</span><i>직접 만든 미드 교재 40회차 이상</i></div>
+    <div><b>3~5명</b><span>소규모 스터디</span></div>
+    <div><b>매시간</b><span>대화 중심 수업</span></div>
+    <div><b>월 2회</b><span>외국인과 언어교환</span></div>
+    <div><b>24시간</b><span>자체 개발 쉐도잉 앱</span></div>
+   </div>
+  </div>
+ </div>
+
+ <section class="band" id="story">
+  <div class="wrap g2 coach" style="align-items:start">
+   <img src="a/coach.jpg" alt="패치잉글리시 대표 클라우드 코치" loading="lazy" style="aspect-ratio:4/3;object-position:72% 30%">
+   <div>
+    <span class="tag">WHAT IS PATCH? · 패치 이야기</span>
+    <h2>영어로 통하는 순간,<br>삶이 한 뼘 넓어져요</h2>
+    <p>대학 시절 외국 친구들과 영어로 회의하고, 밤늦게까지 이야기 나누던 시간이 있었어요. 글로벌 회사에서 유럽과 미국 출장을 다닐 수 있었던 것도 특별한 사람이라서가 아니라, 영어로 소통할 수 있었기 때문이었죠.</p>
+    <p>오래 배우고도 말 한마디 꺼내기 어려워하는 분들을 보며, 영어가 실제로 누군가의 내일을 바꿀 수 있기를 바라는 마음으로 패치잉글리시를 열었어요.</p>
+    <ul class="vals">
+     <li><b>소통</b>실제로 말하고 쓰는 힘, 그리고 상대의 말에 귀 기울이고 공감하며 질문할 수 있는 힘. 소통의 본질에 집중하면 언어 실력은 자연스럽게 따라와요.</li>
+     <li><b>재미</b>꾸준함을 만드는 건 결국 재미예요. 그래서 미드를 수업의 중심에 두었어요. 배우들의 표정과 대사가 함께 떠올라서, 배운 표현이 기억에 오래 남아요.</li>
+     <li><b>사람</b>결국 우리의 목표는 외국인을 만나 소통하는 거예요. 실제로 만나는 기회 속에서 실전 경험을 쌓아요. 그리고 패치잉글리시는 서로의 인생과 꿈을 진심으로 응원하는 따뜻한 공동체를 꿈꿔요.</li>
+    </ul>
+    <p class="sig">클라우드 코치 · 대표 김슬기</p>
+    <div class="row"><a class="btn dark" href="https://www.themosttimes.co.kr/44548" target="_blank" rel="noopener">더모스트타임즈 인터뷰 기사 읽기 ↗</a><a class="btn line" href="#about">패치 이야기 더 보기</a></div>
+   </div>
+  </div>
+ </section>
+
+
+ <section class="band alt" id="hwHome">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">CURRICULUM · 커리큘럼과 숙제</span><h2>숙제까지<br>코치가 설계해요</h2></div><p class="lead">패치잉글리시의 가장 큰 자랑은 커리큘럼이에요. 담당 코치가 늘 커리큘럼을 고민하고 다듬어요. 새로운 기술이나 더 효율적인 교육 방식이 나오면 망설이지 않고 바로 적용하고, 그렇게 발전시켜 온 것만 벌써 여러 차례예요. 어디에 내놓아도 뒤지지 않을 만큼 자신 있어요.</p></div>
+   <div class="hwn"><div><b>612장</b><span>2026년 반별 맞춤 단어장</span></div><div><b>693장</b><span>2026년 단어 시험지</span></div><div><b>매달</b><span>반별 월말평가</span></div></div>
+   <div class="row" style="justify-content:space-between;margin-bottom:6px"><p class="note" style="margin:0">실제 수업 자료의 일부만 살짝 보여 드려요. 옆으로 넘겨 보세요.</p><div class="arrows" data-for="homeHw"><button aria-label="이전 자료">←</button><button aria-label="다음 자료">→</button></div></div>
+   <div class="scr" id="homeHw"></div>
+   <div class="row" style="margin-top:22px"><a class="btn dark" href="#class">수업 방식 자세히 보기</a></div>
+  </div>
+ </section>
+
+ <section class="band ink">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">REAL REVIEWS · 수강생 후기</span><h2>“영어 시간이<br>힐링 타임이 됐어요”</h2></div>
+    <div class="row"><div class="arrows" data-for="homeRv"><button aria-label="이전 후기">←</button><button aria-label="다음 후기">→</button></div><a class="btn sm" style="background:var(--y);color:var(--k)" href="#reviews">후기 전체 보기</a></div></div>
+   <div class="scr" id="homeRv"></div>
+   <p class="note" style="color:#bfb3aa;margin-top:8px">네이버 플레이스 방문자 리뷰에서 옮겼어요. 길이만 줄였고 닉네임·작성일은 그대로예요.</p>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">SHADOWING SHORTS · 따라 말하기 영상</span><h2>수업에서 쓰는 장면,<br>지금 따라 해 보세요</h2></div><a class="btn line sm" href="https://youtube.com/@patchenglish/shorts" target="_blank" rel="noopener">유튜브에서 더 보기 →</a></div>
+   <div class="scr" id="homeSh"></div>
+  </div>
+ </section>
+
+
+
+
+ <section class="band ink">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">S'WITH'CH · 언어교환 모임</span><h2>한 달에 두 번,<br>외국인 친구들과 대화해요</h2></div><p class="lead">학원에서 열리는 외국인 언어교환 모임이에요. 주제별 테이블에서 영어로 이야기해요. 수강생이 아니어도 당근 커뮤니티에서 신청하면 누구나 올 수 있어요.</p></div>
+   <div class="films sw2" id="homeSw"></div>
+   <div class="swp"><img src="a/sw/p1.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p2.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p3.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p4.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p5.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p6.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"></div>
+   <div class="row" style="margin-top:22px"><a class="btn" style="background:var(--y);color:var(--k)" href="https://daangn.com/kr/share/community/ref/invite-group/baK73JkGdhk" target="_blank" rel="noopener">당근에서 S'WITH'CH 참여하기</a><a class="btn line" style="border-color:#fff;color:#fff" href="#switch">모임 더 알아보기</a></div>
+  </div>
+ </section>
+ <section class="band alt">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">OUTING FILMS · 아우팅 영상</span><h2>가끔은 함께<br>떠나기도 해요</h2></div>
+    <div class="row"><div class="arrows" data-for="homeFilms"><button aria-label="이전 영상">←</button><button aria-label="다음 영상">→</button></div></div></div>
+   <p class="lead" style="margin-top:-8px">모임에서 친해진 외국인 친구들과 종종 피크닉, 등산, 계곡으로 아우팅도 떠나요. 관계와 사람에 마음을 쏟을수록, 언어는 자연스럽게 따라온다는 것 아시죠?</p>
+   <div class="scr" id="homeFilms"></div>
+   <p class="note">눌러서 소리와 함께 전체 영상을 볼 수 있어요.</p>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">PATCH NEWS · 소식</span><h2>패치의 요즘 소식</h2></div><a class="btn line sm" href="#news">소식 전체 보기</a></div>
+   <div class="g3" id="homeNews"></div>
+  </div>
+ </section>
+
+
+
+ <section class="band">
+  <div class="wrap"><div class="cta">
+   <div><span class="tag">FREE TRIAL · 무료 체험</span><h2>첫 수업은<br>무료로 들어 보세요</h2><p>무료 OT와 1회 체험 수업. 선착순 소규모 정원이라 카톡으로 빈자리부터 확인해 드려요.</p>
+    <div class="row"><a class="btn kk" href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener"><span class="kdot"></span>카톡으로 신청하기</a><a class="btn line" href="tel:01059641530">전화 010-5964-1530</a></div></div>
+   <div class="flow"><div><i>1</i>카톡으로 “무료 체험” 한 마디</div><div><i>2</i>레벨·목표·가능한 시간 상담</div><div><i>3</i>무료 OT와 1회 체험 수업</div><div><i>4</i>나에게 맞는 반으로 시작</div></div>
+  </div></div>
+ </section>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" data-page="about">
+ <section class="band yel">
+  <div class="wrap g2">
+   <div><span class="tag">ABOUT PATCH</span><h2 style="font-size:clamp(34px,5vw,60px)">내일을 바꾸는,<br>영어 한 조각</h2>
+    <p class="lead">Patch your English, Change your Story. 구멍 난 곳에 조각을 덧대듯, 매주 한 조각씩 영어를 채워 가는 대전의 성인 영어회화 학원이에요.</p>
+    <div class="row" style="gap:10px"><span class="patch w">PATCH YOUR ENGLISH</span><span class="patch p">CHANGE YOUR STORY</span></div></div>
+   <img src="a/room2.jpg" alt="패치잉글리시 교실" style="border-radius:24px;border:3px solid var(--k)">
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap g2 coach" style="align-items:start">
+   <img src="a/coach.jpg" alt="클라우드 코치" style="aspect-ratio:4/3">
+   <div>
+    <span class="tag">HEAD COACH · 클라우드 코치</span>
+    <h2>왜 패치를<br>시작했냐면요</h2>
+    <p>대학생 때 독일, 중동 친구들과 영어로 회의하고 발표하던 순간, 미국인 친구와 도서관에서 두세 시간을 내리 이야기하던 밤을 기억해요. 글로벌 회사 신입사원 때 유럽과 미국 출장을 두 번씩 다녀온 것도, 영어로 소통할 수 있었기에 찾아온 기회였어요.</p>
+    <p>오래 배우고도 말 한마디가 어려운 사람들을 보며, 공학도에서 방향을 틀어 소통 중심의 영어 학원을 열었습니다.</p>
+    <ul class="ck">
+     <li>목표는 간단해요. 실용적으로, 효율적으로, 즐겁게.</li>
+     <li>그리고 서로의 인생과 꿈을 응원하는 따뜻한 공동체.</li>
+     <li>2025년 7월 <a href="https://www.themosttimes.co.kr/44548" target="_blank" rel="noopener">더모스트타임즈</a> 인터뷰 소개</li>
+    </ul>
+    <p class="note">“초보였던 사람이 초보를 이해할 수 있습니다. 반드시 성장할 수 있습니다.” · 리뷰 답글 중에서</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="band alt">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">WHY PATCH</span><h2>패치만의 세 가지</h2></div></div>
+   <div class="g3">
+    <div class="card"><h3>재미있는 미드가 교재</h3><p class="mut">외국인을 직접 만나는 것 다음으로 좋은 공부가 재미있는 콘텐츠라고 믿어요. 재미가 있어야 오래 가고, 오래 가야 늘어요.</p><a href="#drama">드라마로 배우기 →</a></div>
+    <div class="card"><h3>외국인 친구를 만나는 곳</h3><p class="mut">한국어를 배우고 싶은 외국인과 영어를 쓰고 싶은 한국인을 한자리에. 언어교환 모임과 아우팅이 수업 밖 무대예요.</p><a href="#switch">S'WITH'CH 모임 →</a></div>
+    <div class="card"><h3>매일 하게 만드는 장치</h3><p class="mut">오영완(오늘 영어 완료) 인증 챌린지로 서로 독려하고, 열심히 한 분께는 상품과 수업료 할인을 드려요.</p><a href="#news">오영완 소식 →</a></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">OUR SPACE</span><h2>편안하게 말이 나오는 공간</h2></div><p class="lead">월평동 무지개아파트 상가 2층. 큰 테이블에 둘러앉아, 음료 한 잔과 함께 수업해요.</p></div>
+   <div class="mosaic">
+    <figure class="w2 h2"><img src="a/room1.jpg" alt="교실 전경" loading="lazy"></figure>
+    <figure class="w2"><img src="a/room3.jpg" alt="상담 데스크" loading="lazy"></figure>
+    <figure><img src="a/cls2.jpg" alt="수업 중 모습" loading="lazy"></figure>
+    <figure><img src="a/g_class.jpg" alt="원어민 게스트와 수업" loading="lazy"></figure>
+   </div>
+  </div>
+ </section>
+</section>
+
+<!-- ============ CLASS ============ -->
+<section class="page" data-page="class">
+ <section class="band yel">
+  <div class="wrap">
+   <span class="tag">CLASSES</span><h2 style="font-size:clamp(34px,5vw,60px)">말하는 시간이<br>제일 긴 수업</h2>
+   <p class="lead">레벨 상담 후 비슷한 실력끼리 3~5명으로 반을 꾸려요. 교재보다 대화가 중심이고, 매 수업 대화에서 나온 내 문장과 단어로 맞춤 자료를 만들어 드려요.</p>
+   <div class="steps" style="margin-top:34px">
+    <div><b>STEP 1</b>미드 장면으로 듣고 받아쓰기</div>
+    <div><b>STEP 2</b>배우처럼 따라 말하기(미믹킹)</div>
+    <div><b>STEP 3</b>주제 대화·프리토킹, 즉석 피드백</div>
+    <div><b>STEP 4</b>영작 숙제 → 다음 수업에서 말해 보기</div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">CURRICULUM · 커리큘럼과 숙제</span><h2>코치가 고민해서 만든<br>다양한 숙제</h2></div><p class="lead">패치잉글리시의 가장 큰 자랑은 커리큘럼이에요. 담당 코치가 늘 커리큘럼을 고민하고 다듬어요. 새로운 기술이나 더 효율적인 교육 방식이 나오면 망설이지 않고 바로 적용하고, 그렇게 발전시켜 온 것만 벌써 여러 차례예요. 어디에 내놓아도 뒤지지 않을 만큼 자신 있어요. 수업에서 나온 내 문장과 단어로 숙제를 만들고, 다음 수업에서 다시 확인해요.</p></div>
+   <div class="hwn"><div><b>612장</b><span>2026년 반별 맞춤 단어장</span></div><div><b>693장</b><span>2026년 단어 시험지</span></div><div><b>매달</b><span>반별 월말평가</span></div></div>
+   <div class="hwg" id="classHw"></div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">WHO IS IT FOR</span><h2>이런 분들이 오세요</h2></div></div>
+   <div class="g3">
+    <div class="card"><h3>왕초보·영어 울렁증</h3><p class="mut">틀려도 괜찮은 분위기에서 작은 시도부터. 왕초보·초보는 주 2회(TYPE B)를 추천해요.</p></div>
+    <div class="card"><h3>미드·여행·일상 회화</h3><p class="mut">미드 표현을 내 말로 바꿔 쓰고, 외국인 모임에서 진짜로 써 봐요.</p></div>
+    <div class="card"><h3>OPIc·시험 준비</h3><p class="mut">시험 과정에 맞춘 맞춤 커리큘럼으로 함께 준비해요. “늘 IM만 나왔는데 IH가 나왔어요” 같은 후기가 있어요.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band alt">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">TUITION</span><h2>수업료</h2></div><p class="lead">기본 시간당 3만 원. 월 수업 시간이 한 단계 늘 때마다 시간당 2,000원씩 내려가요. 모두 오프라인 수업이에요.</p></div>
+   <div class="g2" style="align-items:start">
+    <div class="ptype a"><h3>TYPE A · 주 1회 (월 4회)</h3>
+     <div class="prow h"><span>1회 수업 · 정원</span><span>월 수업료</span><span>시간당</span></div>
+     <div class="prow"><span><b>1시간</b> <small class="mut">최대 3인</small></span><span class="won">120,000원</span><span class="hr">30,000원</span></div>
+     <div class="prow"><span><b>1.5시간</b> <small class="mut">최대 4인</small></span><span class="won">168,000원</span><span class="hr">28,000원</span></div>
+     <div class="prow"><span><b>2시간</b> <small class="mut">최대 5인</small></span><span class="won">208,000원</span><span class="hr">26,000원</span></div>
+    </div>
+    <div class="ptype b"><h3>TYPE B · 주 2회 (월 8회)</h3>
+     <div class="prow h"><span>1회 수업 · 정원</span><span>월 수업료</span><span>시간당</span></div>
+     <div class="prow"><span><b>1시간</b> <small class="mut">최대 3인</small></span><span class="won">208,000원</span><span class="hr">26,000원</span></div>
+     <div class="prow"><span><b>1.5시간</b> <small class="mut">최대 4인</small></span><span class="won">288,000원</span><span class="hr">24,000원</span></div>
+     <div class="prow"><span><b>2시간</b> <small class="mut">최대 5인</small></span><span class="won">352,000원</span><span class="hr">22,000원</span></div>
+    </div>
+   </div>
+   <div class="disc">
+    <div><b>20%</b>대학생 상시 할인</div>
+    <div><b>10%</b>오영완 챌린지 성공 시 매달 추가 할인</div>
+    <div><b>3% · 5%</b>2개월 · 3개월 선납 할인</div>
+   </div>
+   <p class="note" style="margin-top:14px">할인은 모두 함께 적용돼요. 2026년 12월 기준.</p>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap g2" style="align-items:start">
+   <div>
+    <span class="tag">REFUND</span><h2>교습비 반환 기준</h2>
+    <p class="mut">「학원의 설립·운영 및 과외교습에 관한 법률」 시행령 기준을 따릅니다.</p>
+    <table class="ref">
+     <tr><th>반환 사유 발생 시점</th><th>반환 금액</th></tr>
+     <tr><td>수업 시작 전</td><td>이미 낸 수업료 전액</td></tr>
+     <tr><td>총 수업 시간의 1/3이 지나기 전</td><td>이미 낸 수업료의 2/3</td></tr>
+     <tr><td>총 수업 시간의 1/2이 지나기 전</td><td>이미 낸 수업료의 1/2</td></tr>
+     <tr><td>총 수업 시간의 1/2이 지난 뒤</td><td>반환하지 않음</td></tr>
+    </table>
+    <p class="note" style="margin-top:10px">수업 기간이 1개월을 넘으면, 반환 사유가 생긴 달은 위 기준으로, 남은 달은 전액 반환해요.</p>
+   </div>
+   <div>
+    <span class="tag">FAQ</span><h2>자주 묻는 질문</h2>
+    <div id="faq"></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band yel">
+  <div class="wrap"><div class="row" style="justify-content:space-between">
+   <div><h2>나에게 맞는 반이 궁금하다면</h2><p class="lead" style="margin:0">카톡으로 레벨과 가능한 시간을 알려 주세요. 빈자리 있는 반을 바로 찾아 드려요.</p></div>
+   <a class="btn kk" href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener"><span class="kdot"></span>카톡 상담</a>
+  </div></div>
+ </section>
+</section>
+
+<!-- ============ DRAMA ============ -->
+<section class="page" data-page="drama">
+ <section class="band ink">
+  <div class="wrap g2">
+   <div><span class="tag">LEARN WITH DRAMA</span><h2 style="font-size:clamp(34px,5vw,60px)">드라마로<br>배우는 영어</h2>
+    <p class="lead">재미만큼 우리를 꾸준하게 만드는 건 없어요. 패치는 미드 장면을 듣고, 받아쓰고, 따라 말하고, 내 말로 바꿔 쓰는 순서로 배워요.</p>
+    <div class="row"><a class="btn" style="background:var(--y);color:var(--k)" href="https://youtube.com/@patchenglish" target="_blank" rel="noopener">유튜브 채널 보기</a></div></div>
+   <div class="scr" id="dramaSh" style="padding-left:0"></div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">OUR DRAMAS</span><h2>지금 수업하는 작품</h2></div><p class="lead">작품마다 레벨별(초급·초중급·중급) 책과 쇼츠 영상이 있어요.</p></div>
+   <div class="g5" id="dramas"></div>
+  </div>
+ </section>
+
+ <section class="band yel">
+  <div class="wrap">
+   <span class="tag">HOW IT WORKS</span><h2>한 장면을 내 것으로 만드는 4단계</h2>
+   <div class="steps" style="margin-top:30px">
+    <div><b>01 · LISTEN</b>장면을 보고 들리는 대로 받아쓰기. 레벨마다 빈칸 수가 달라요.</div>
+    <div><b>02 · MIMIC</b>0.5배속 → 0.75배속 → 1배속. 억양과 호흡까지 따라 말하기.</div>
+    <div><b>03 · MAKE</b>표현을 내 상황에 맞게 바꿔 영작하고 수업에서 말해 보기.</div>
+    <div><b>04 · USE</b>S'WITH'CH 모임에서 외국인 친구에게 진짜로 써 보기.</div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap g2">
+   <div class="card" style="background:var(--b);color:var(--k)">
+    <span class="tag">PATCH APP</span>
+    <h2>집에서도 이어지는<br>쉐도잉 앱</h2>
+    <p>수업에서 본 장면을 집에서 받아쓰고, 녹음하면 바로 채점돼요. 연속 학습일과 배지로 매일 하는 재미까지.</p>
+    <p class="note" style="color:#0a2a3a">수강생 전용 · 가입 후 코치 승인</p>
+    <a class="btn dark" href="https://patchclaude.github.io/patch-shadowing/" target="_blank" rel="noopener">쉐도잉 앱 열기 →</a>
+   </div>
+   <div>
+    <span class="tag">PATCH BOOKS</span><h2>작품별 드라마 책</h2>
+    <p class="lead">한 회차를 초급·초중급·중급 세 단계로. 받아쓰기, 미믹킹, 글쓰기 질문까지 한 권에 담았어요. 오피스·프렌즈·모던패밀리·인턴·원더.</p>
+    <a class="btn line" href="https://youtube.com/@patchenglish/shorts" target="_blank" rel="noopener">쇼츠로 맛보기</a>
+   </div>
+  </div>
+ </section>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="page" data-page="reviews">
+ <section class="band ink">
+  <div class="wrap">
+   <span class="tag">REVIEWS</span><h2 style="font-size:clamp(34px,5vw,60px)">수강생이 직접 쓴<br>패치 이야기</h2>
+   <p class="lead">네이버 플레이스 방문자 리뷰에서 옮겼어요. 길이만 줄였고 닉네임과 작성일은 그대로예요. 리뷰에 가장 많이 붙은 키워드는 이거예요.</p>
+   <div class="tags"><span>선생님이 열정적이에요</span><span>맞춤 지도를 잘해줘요</span><span>수업이 체계적이에요</span><span>초보자에게도 적합해요</span><span>학생과 소통을 잘해요</span><span>소수정예예요</span></div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="chips" id="chips"></div>
+   <div class="rvgrid" id="rvAll"></div>
+   <div class="row" style="margin-top:20px"><a class="btn dark" href="https://map.naver.com/p/search/%ED%8C%A8%EC%B9%98%EC%9E%89%EA%B8%80%EB%A6%AC%EC%8B%9C" target="_blank" rel="noopener">네이버에서 리뷰 더 보기</a><a class="btn kk" href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener"><span class="kdot"></span>나도 무료 체험</a></div>
+  </div>
+ </section>
+</section>
+
+<!-- ============ SWITCH ============ -->
+<section class="page" data-page="switch">
+ <section class="band" style="background:var(--p);color:var(--k)">
+  <div class="wrap g2">
+   <div><span class="tag">S'WITH'CH · SPEAK WITH PATCH</span><h2 style="font-size:clamp(34px,5vw,60px)">수강생이 아니어도<br>함께할 수 있어요</h2>
+    <p class="lead" style="color:#4a3e37">한 달에 두 번 열리는 외국인 언어교환 모임. 아래 당근 커뮤니티에 가입하면 패치 수강생이 아니어도 누구나 언어교환 모임에 참여할 수 있어요.</p>
+    <div class="row"><a class="btn dg" href="https://daangn.com/kr/share/community/ref/invite-group/baK73JkGdhk" target="_blank" rel="noopener">당근 커뮤니티 가입하고 참여하기</a><a class="btn line" href="https://instagram.com/patchenglishofficial" target="_blank" rel="noopener">모임 사진 보기</a></div></div>
+   <img src="a/g_swc.jpg" alt="S'WITH'CH 언어교환 모임 사진" style="border-radius:24px;border:3px solid var(--k)">
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">HOW TO JOIN</span><h2>참여 방법</h2></div></div>
+   <div class="steps">
+    <div><b>01</b>당근 커뮤니티 링크로 가입</div>
+    <div><b>02</b>커뮤니티에 올라오는 다음 모임 공지 확인</div>
+    <div><b>03</b>참여 신청 후 모임 날 학원으로</div>
+    <div><b>04</b>주제별 테이블에서 외국인 친구들과 대화</div>
+   </div>
+  </div>
+ </section>
+ <section class="band ink">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">S'WITH'CH FILMS · 모임 영상</span><h2>모임은 이런 분위기예요</h2></div><p class="lead">한 달에 두 번, 학원에서 외국인 친구들과 영어로 대화해요. 눌러서 소리와 함께 보세요.</p></div>
+   <div class="films sw2" id="swSw"></div>
+   <div class="swp"><img src="a/sw/p1.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p2.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p3.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p4.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p5.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"><img src="a/sw/p6.jpg" alt="S'WITH'CH 12월 모임 사진" loading="lazy"></div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">OUTING FILMS · 아우팅 영상</span><h2>가끔은 아우팅도 떠나요</h2></div><p class="lead">관계와 사람에 마음을 쏟을수록 언어는 따라와요. 피크닉, 요가, 등산, 계곡까지 함께 떠난 날들이에요.</p></div>
+   <div class="films" id="swFilms"></div>
+  </div>
+ </section>
+ <section class="band alt">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">OUTINGS</span><h2>아우팅 사진</h2></div><p class="lead">외국인 친구들과 등산, 계곡, 썰매, 파티까지. 종종 함께 놀러 가요.</p></div>
+   <div class="mosaic">
+    <figure class="w2 h2"><img src="a/g_party.jpg" alt="파티 단체 사진" loading="lazy"><figcaption>파티</figcaption></figure>
+    <figure><img src="a/g_helmet.jpg" alt="겨울 아우팅" loading="lazy"><figcaption>겨울 아우팅</figcaption></figure>
+    <figure><img src="a/hike2.jpg" alt="등산 단체 사진" loading="lazy"><figcaption>등산</figcaption></figure>
+    <figure><img src="a/g_bbq.jpg" alt="바비큐 모임" loading="lazy"><figcaption>바비큐</figcaption></figure>
+    <figure><img src="a/meet2.jpg" alt="저녁 모임" loading="lazy"><figcaption>저녁 모임</figcaption></figure>
+    <figure class="w2"><img src="a/g_drama.jpg" alt="카페 스터디 모임" loading="lazy"><figcaption>카페 모임</figcaption></figure>
+    <figure class="w2"><img src="a/cafe3.jpg" alt="외국인 친구들과 카페" loading="lazy"><figcaption>언어교환</figcaption></figure>
+   </div>
+   <div class="row" style="margin-top:26px"><a class="btn dg" href="https://daangn.com/kr/share/community/ref/invite-group/baK73JkGdhk" target="_blank" rel="noopener">당근에서 S'WITH'CH 참여하기</a></div>
+  </div>
+ </section>
+</section>
+
+<!-- ============ NEWS ============ -->
+<section class="page" data-page="news">
+ <section class="band ink">
+  <div class="wrap g2">
+   <div><span class="tag">NEW · 2027.01</span><h2 style="font-size:clamp(34px,5vw,60px)">PATCH<br>ENGLISH GYM</h2>
+    <p class="lead">가르치는 학원에서, 하게 만드는 영어 짐으로. 정규 수업에 더해 와서 숙제하고 코치와 1:1로 말해 보는 ‘오픈 짐’ 시간이 열려요.</p>
+    <p style="color:#fff;font-weight:700">2027년 1월 4일 주 시작 · 1월 17일까지 무료 체험</p></div>
+   <div class="card">
+    <h3>오픈 짐 시간표</h3>
+    <div class="info">
+     <div><b>짐 1</b><span>화요일 18:00 – 19:20</span></div>
+     <div><b>짐 2</b><span>화요일 20:00 – 21:20</span></div>
+     <div><b>짐 3</b><span>금요일 10:00 – 12:00</span></div>
+     <div><b>정원</b><span>시간마다 6명 · 전날 밤 10시까지 앱에서 신청</span></div>
+    </div>
+    <p class="note" style="margin:14px 0 0">멤버십 구성과 금액은 확정되면 여기에 안내해요.</p>
+   </div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="head"><div><span class="tag">PATCH NEWS</span><h2>소식</h2></div><div class="row"><a class="btn line sm" href="https://blog.naver.com/patchenglish153" target="_blank" rel="noopener">블로그</a><a class="btn line sm" href="https://instagram.com/patchenglishofficial" target="_blank" rel="noopener">인스타그램</a></div></div>
+   <div class="g3" id="allNews"></div>
+  </div>
+ </section>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="page" data-page="visit">
+ <section class="band yel">
+  <div class="wrap"><span class="tag">VISIT</span><h2 style="font-size:clamp(34px,5vw,60px)">찾아오는 길</h2><p class="lead">갈마역에서 걸어서 5분, 무지개아파트 상가 2층이에요. 주차는 무료예요.</p></div>
+ </section>
+ <section class="band">
+  <div class="wrap g2" style="align-items:start">
+   <div class="mapcard"><img src="a/room3.jpg" alt="패치잉글리시 입구 쪽 모습"><div class="bd">
+    <div class="row"><a class="btn dark sm" href="https://map.naver.com/p/search/%ED%8C%A8%EC%B9%98%EC%9E%89%EA%B8%80%EB%A6%AC%EC%8B%9C" target="_blank" rel="noopener">네이버 지도</a><a class="btn line sm" href="https://map.kakao.com/?q=%ED%8C%A8%EC%B9%98%EC%9E%89%EA%B8%80%EB%A6%AC%EC%8B%9C" target="_blank" rel="noopener">카카오맵</a></div></div></div>
+   <div class="info">
+    <div><b>주소</b><span>대전 서구 청사서로 11, 무지개아파트 상가동 2층 202호<br><span class="mut">(지번) 월평동 300</span></span></div>
+    <div><b>지하철</b><span>대전 1호선 갈마역에서 도보 5분</span></div>
+    <div><b>주차</b><span>무료 주차</span></div>
+    <div><b>상담</b><span><a href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener">카카오톡 채널 ‘패치잉글리시’</a> · 010-5964-1530</span></div>
+    <div><b>수업 시간</b><span>반마다 달라요. 카톡으로 가능한 시간을 알려 주세요.</span></div>
+    <div><b>SNS</b><span><a href="https://instagram.com/patchenglishofficial" target="_blank" rel="noopener">Instagram</a> · <a href="https://youtube.com/@patchenglish" target="_blank" rel="noopener">YouTube</a> · <a href="https://blog.naver.com/patchenglish153" target="_blank" rel="noopener">Blog</a></span></div>
+    <a class="btn kk" href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener"><span class="kdot"></span>방문 전 카톡으로 예약하기</a>
+   </div>
+  </div>
+ </section>
+</section>
+
+<!-- ============ KOREAN ============ -->
+<section class="page" data-page="korean" lang="en">
+ <section class="band" style="background:var(--b);color:var(--k)">
+  <div class="wrap g2">
+   <div><span class="tag">PATCHKOREAN</span><h2 style="font-size:clamp(34px,5vw,60px);font-family:Montserrat,sans-serif">Learn Korean<br>with K-dramas</h2>
+    <p class="lead" style="color:#0a2a3a">Real Korean from real K-drama scenes, taught by the PATCH team in Daejeon. Small classes, friendly coaches, and a community where Koreans and internationals meet every month.</p>
+    <div class="row"><a class="btn dark" href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener">Ask us on KakaoTalk</a><a class="btn line" href="#switch">Join S'WITH'CH</a></div></div>
+   <img src="a/meet1.jpg" alt="Korean and international friends at a PATCH meetup" style="border-radius:24px;border:3px solid var(--k)">
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap g3">
+   <div class="card"><h3>K-drama expressions</h3><p class="mut">Short videos that break down the lines people actually say in Korean dramas.</p></div>
+   <div class="card"><h3>TOPIK preparation</h3><p class="mut">Vocabulary and grammar test sets built for your target level, from TOPIK I to TOPIK II.</p></div>
+   <div class="card"><h3>Language exchange</h3><p class="mut">Speak English, learn Korean. Join S'WITH'CH twice a month and make Korean friends.</p></div>
+  </div>
+  <div class="wrap"><p class="note" style="margin-top:20px">Address: 11 Cheongsaseo-ro, Seo-gu, Daejeon (Rainbow Apt. shopping center, 2F #202) · 5 min walk from Galma Station · Free parking</p></div>
+ </section>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap fgrid">
+  <div>
+   <div class="fl">PATCH <b>ENGLISH</b></div>
+   <p>내일을 바꾸는, 영어 한 조각<br>Patch your English, Change your Story</p>
+   <p>패치잉글리시 · 대전 서구 청사서로 11, 무지개아파트 상가동 202호<br>상담 010-5964-1530 · 카카오톡 채널 패치잉글리시<br>상호 패치잉글리시 · 대표 김슬기 · 사업자등록번호 515-09-67184<br>교습비와 반환 기준은 <a href="#class">수업·수업료</a>에 게시</p>
+  </div>
+  <nav aria-label="하단 메뉴"><a href="#about">패치 소개</a><a href="#class">수업·수업료</a><a href="#drama">드라마로 배우기</a><a href="#reviews">수강 후기</a><a href="#switch">S'WITH'CH 모임</a></nav>
+  <nav aria-label="외부 링크"><a href="https://instagram.com/patchenglishofficial" target="_blank" rel="noopener">Instagram</a><a href="https://youtube.com/@patchenglish" target="_blank" rel="noopener">YouTube</a><a href="https://blog.naver.com/patchenglish153" target="_blank" rel="noopener">Naver Blog</a><a href="https://patchclaude.github.io/patch-shadowing/" target="_blank" rel="noopener">쉐도잉 앱</a><a href="#korean">PATCHKOREAN</a></nav>
+ </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="모임 영상"><button class="x" id="mx" aria-label="닫기">✕</button><div><video id="mv" controls playsinline></video><p id="mt"></p></div></div>
+
+<div class="fab">
+ <a class="s" href="https://instagram.com/patchenglishofficial" target="_blank" rel="noopener" aria-label="인스타그램">IG</a>
+ <a class="s" href="https://youtube.com/@patchenglish" target="_blank" rel="noopener" aria-label="유튜브">YT</a>
+ <a class="k" href="https://pf.kakao.com/_yGmyG/chat" target="_blank" rel="noopener"><span class="kdot"></span>카톡 상담</a>
+</div>
+
+<script>
+{
+const RV=[
+["minjeongii","2026.04.28","처음 학원에 다닐 때는 영어로 말하는 게 많이 어색하고 긴장됐었는데, 선생님께서 항상 밝고 열정적으로 이끌어 주시고 편안한 분위기를 만들어 주셔서 점점 마음이 풀리고 대화하는 시간이 즐거워졌습니다. 벌써 다닌 지 4개월, 영어로 말하는 부담도 많이 줄었어요!","beg moim"],
+["유알어멍청","2026.02.19","늘 IM만 나와서 포기하려고 했는데 선생님 만나고 IH가 나왔어요! 대전에 오픽을 전문으로 하는 학원은 몇 없는데, 패치잉글리시 강력 추천합니다. 매일 오영완을 통해 학습하는 즐거움도 있어요.","test"],
+["mm9527","2026.07.09","남편이랑 같이 등록했어요! 둘 다 왕초보에 내향형 인간들인데, 선생님이 엄청 격려해 주시고 저희 수준에 잘 맞게 수업을 구성해 주셔서 다닌 지 한 달 만에 자신감이 좀 붙었습니다. 초보 분들도 완전 강추합니다~","beg"],
+["rkd78","2026.04.13","수업 시간이 즐거워서 힐링하러 가는 학원입니다! 선생님도 학생들도 모두 즐겁게 영어 배우고 언어교환 모임도 유익하고 좋아요. 선생님이 하라는 것만 잘해도 영어 실력이 상승할 수밖에 없습니다.","moim"],
+["은찌모","2026.05.22","예전에는 말 한마디 잘 못했는데 이제는 조금씩 말하기가 편해지는 것 같습니다. 영작 숙제를 학원에서 뱉어 보는 연습을 하니 확실히 좋아요. 비슷한 레벨끼리 소수정예라 내향인인 저도 부담 없이 즐기면서 수업해요!","small moim"],
+["내안에나를찾자","2026.04.12","늦은 나이에 영어회화를 시작하면서 걱정이 많았는데, 작은 시도 하나하나를 따뜻하게 격려해 주셔서 자연스럽게 말할 수 있는 자신감이 생겼습니다. ‘할 수 있다’는 희망을 얻을 수 있는 곳이에요.","beg"],
+["이화하하","2026.02.19","온라인 영어를 결제해서 들어도 수업 일수만 채우고 실력은 늘지 않더라고요. 여기 다니면서부터 조금씩 말이 트이기 시작했어요. 소그룹이라 더 집중해서 말하고 듣기를 연습할 수 있어요.","small"],
+["fiwn","2026.11.27","수준에 맞게 반 배치도 잘해 주시고, 자신감을 넣어 주시고 말할 수 있는 환경을 잘 만들어 주십니다. 영단어 암기도 선생님 방식으로 하니 기억에 많이 남아요. 역대급으로 좋은 학원을 발견해서 너무 좋아요.","small"],
+["둘리6010","2026.03.31","왕초보인 제가 기대 이상으로 만족하고 있어서 몇 글자 적습니다. 틀려도 영어로 말하는 것에 훨씬 부담을 덜 느낍니다. 외국인들과 만남의 기회, 계절별 나들이까지 다양한 말하기 기회가 있어요. 초보 탈출이 꿈입니다.","beg moim"],
+["영차영차1234","2026.02.21","벌써 8개월 가까이 다니고 있어요. 여러 곳을 상담받았는데 패치잉글리시가 가장 열정적이고 맞춤으로 해 주신다는 생각이 들었고, 잘한 선택이었어요. 바빠서 영어를 내려놓을까 하다가도 계속해 보자는 마음이 생겨요!","small"],
+["Taen","2026.01.26","영어 스터디 오는 게 하나의 취미 활동이 될 만큼 즐겁고 알찬 시간입니다. 낯을 많이 가리지만 정기적인 아웃팅과 언어교환 모임 덕분에 편안하게 대화할 기회가 많아요. OPIc도 코치님과 준비해 매우 만족스러운 점수를 받았어요!","test moim"],
+["수연5353","2026.11.27","매 수업 때 부족했던 부분을 보완할 수 있도록 바로바로 맞춤형 자료를 만들어 주시는 점이 정말 좋습니다. 일률적인 교재가 아니라 나에게 필요한 단어들이 들어 있어서 유용해요!","small"],
+["Sang A0","2026.11.11","스피킹 위주로 수업이 진행돼서 발화 기회가 많습니다. 막히는 부분을 잘 짚어서 설명해 주시고, 수업 피드백도 체계적으로 해 주셔서 공부하는 데 큰 도움이 됩니다.","small"],
+["승낭콩","2026.06.23","영어 공포증이 있었는데 패치 회화 수업 덕분에 영어에 흥미를 붙일 수 있었어요! 지금까지 다닌 학원들 중에 제일 재밌어서 작년에 이어 올해도 등록했습니다.","beg"],
+["두탁87","2026.02.21","외국인들과 함께하는 모임, 아웃팅 등 다양한 프로그램도 준비해 주시고, 공부 자료도 영어 실사용에 꼭 필요한 부분들로 마련해 주셔서 영어를 배워 가는 맛이 느껴지는 영어맛집입니다!","moim"],
+["저녁2022","2026.02.13","왕초보인데 알아듣기 쉽게, 뭐가 부족한지 금방 알아차리셔서 쏙쏙 개인 맞춤 지도 잘해 주세요. 수업 시간이 금방 가요. 너무 재밌어요~","beg"],
+["8ㅇㅅㅇ8","2026.04.08","매번 수업에서 대화한 내용을 바탕으로 그 단어에 맞게 문장을 하나하나 만들어 주십니다. 정성이 느껴져요. 편안하게 배울 수 있는 것이 가장 큰 장점인 것 같습니다!","small"],
+["오벌레45","2026.02.19","숨차게 달리고 싶으면 달릴 수 있고, 천천히 즐기고 싶으면 즐길 수 있는 수업 방식과 맞춤 환경이 가장 큰 장점이에요. 매달 진행하는 외국인과의 언어교환 모임도 패치만의 특장점!","moim"],
+["minjeongii","2026.01.27","고등학생이라 내신 영어도 신경 써야 했는데, 문법에서 헷갈리는 부분을 하나하나 자세하게 설명해 주셔서 정말 도움이 많이 됐어요. 수업 외에도 다양한 모임과 활동이 있어서 참여할수록 추억이 쌓여요.","test moim"],
+["보리밥37","2026.03.17","인생 영어 학원입니다.. 다른 지역으로 가고 싶지 않을 정도로!!",""],
+["mcp****","2026.09.29","Very passionate teacher who goes above and beyond to help study for exams.","test"],
+["수연5353","2026.10.24","선생님이 대화를 잘 주도해 주셔서 초보자인 저도 편하게 여러 가지 새로운 표현들을 익혀 볼 수 있었어요. 주 1회 수업이지만 매주 살펴볼 수 있는 수업 자료를 주셔서 한 주가 알찬 느낌이에요.","beg"]
+];
+const NEWS=[
+["#news","gym","새 프로그램 · 2027.01","PATCH ENGLISH GYM 오픈","정규 수업에 오픈 짐과 1:1 토크를 더해요. 1월 17일까지 무료 체험."],
+["https://instagram.com/patchenglishofficial","a/hero.jpg","S'WITH'CH · 2026.12","연말 포틀럭 파티","외국인 친구들과 음식을 나누며 한 해를 마무리했어요."],
+["https://patchclaude.github.io/patch-shadowing/","a/study1.jpg","학습 도구 · 2026.12","수강생 쉐도잉 앱 오픈","수업 장면을 집에서 받아쓰고 녹음하면 바로 채점돼요."],
+["#class","a/cls1.jpg","수업료 · 2026.12","새 수업료 안내","시간당 3만 원부터, 수업이 늘수록 시간당 2천 원씩 할인돼요."],
+["https://instagram.com/patchenglishofficial","a/g_oyw.jpg","오영완 · 2026.11","11월 오영완 시상","한 달 동안 매일 영어를 인증한 MVP와 근면상을 축하해요."],
+["https://www.themosttimes.co.kr","a/room1.jpg","언론 · 2025.07","더모스트타임즈 인터뷰","‘소통’을 목표로 한 효율적이고 실용적인 영어회화 수업을 소개했어요."]
+];
+const SH=[["https://youtube.com/@patchenglish/shorts","short1","오피스 S1E1 쉐도잉 훈련"],["https://youtube.com/@patchenglish/shorts","short2","모던패밀리 S1E6 쉐도잉 훈련"],["https://youtube.com/@patchenglish/shorts","short3","프렌즈 S1E3 쉐도잉 훈련"]];
+const FILMS=[["o2605","2026 · 5월","갑천 호수공원 봄 피크닉","https://www.youtube.com/watch?v=LXFeafSUFgY"],["o10","2025 · 10월","보드게임 파티"],["o08","2025 · 8월","계곡 물놀이"],["o06","2025 · 6월","노래방과 보드게임"],["o05","2025 · 5월","옥상 바비큐 파티"],["o04","2025 · 4월","봄 등산"],["o03","2025 · 3월","치킨 맛집 탐방"],["o02","2025 · 2월","천안 독립기념관"],["o01","2025 · 1월","영어 요가"]];
+const SWF=[["s1212","2026 · 12월","연말 포틀럭 모임"],["s0523","2026 · 5월","언어교환 모임"]];
+const HW=[["book","드라마 책","레벨별 받아쓰기","같은 미드 장면을 초급·초중급·중급 빈칸으로. 듣고 쓰고, QR로 영상을 보며 따라 말해요."],["app","쉐도잉 앱","미믹킹 3단계","0.5배속 자막부터 1배속 자막 없이까지. 집에서도 앱으로 단계를 올려요."],["scene","드라마 책","장면 요약·표현","장면마다 핵심 표현을 정리하고 내 말로 줄거리를 요약해요."],["write","드라마 책","영작 질문","장면 속 주제로 내 생각을 영어로 쓰고, 다음 수업에서 말로 꺼내요."],["voca","반별 단어장","수업에서 나온 단어로","그 반 대화에서 나온 단어와 예문으로 매주 새로 만들어요."],["test","단어 시험","주간 단어 시험","단어장 예문을 다시 영어로. 외운 게 진짜 내 문장이 됐는지 확인해요."],["mvt","월말평가","Monthly Review Test","한 달 배운 문장을 영작하고, 뉘앙스와 교정까지 다시 짚어요."],["gram","문법 드릴링","드릴링·오답 노트","헷갈리는 문법은 수십 문장 드릴로 손에 익히고, 틀린 건 오답 노트로."],["oyw","오영완 챌린지","오늘 영어 완료","매일 공부를 카톡으로 인증하고, 달마다 시상해요."]];
+const DR=[["오피스","The Office","a/d_office.jpg"],["프렌즈","Friends","a/d_friends.jpg"],["모던패밀리","Modern Family","a/d_modern.jpg"],["인턴","The Intern","a/d_intern.jpg"],["원더","Wonder",""]];
+const FAQ=[
+["완전 왕초보인데 따라갈 수 있을까요?","네. 상담에서 레벨을 보고 비슷한 실력끼리 반을 꾸려요. 왕초보·초보는 주 2회(TYPE B)를 추천해요. 후기에도 왕초보로 시작한 분들이 많아요."],
+["한 반에 몇 명이에요?","수업 길이에 따라 최대 3~5명이에요. 모두가 매시간 직접 말할 수 있는 인원이에요."],
+["체험 수업이 정말 무료예요?","네. 무료 OT와 1회 체험 수업을 들어 보고 결정하시면 돼요. 정원이 작아 카톡으로 먼저 자리를 확인해 드려요."],
+["수업 요일과 시간은요?","반마다 달라요. 카톡으로 가능한 요일과 시간을 알려 주시면 빈자리가 있는 반을 찾아 드려요."],
+["숙제가 많나요?","부담 없는 영작 숙제와 쉐도잉 앱 연습이 있어요. 혼자서는 안 하던 공부를 자연스럽게 하게 되는 정도예요."],
+["OPIc이나 시험 준비도 되나요?","네. 시험 과정에 맞춘 커리큘럼으로 함께 준비해요. 맞춤 자료를 수업마다 만들어 드려요."],
+["외국인 모임은 수강생만 가나요?","아니요. 당근 커뮤니티 ‘S'WITH'CH’에 가입하면 수강생이 아니어도 언어교환 모임에 참여할 수 있어요."],
+["할인은 어떤 게 있어요?","대학생 20% 상시 할인, 오영완 챌린지 성공 시 매달 10% 추가 할인, 2개월 3%·3개월 5% 선납 할인이 있고 모두 함께 적용돼요."],
+["주차할 수 있나요?","네, 무료 주차가 돼요. 갈마역에서 걸어서 5분 거리예요."]
+];
+const CH=[["all","전체"],["beg","왕초보·초보"],["small","소수정예·맞춤"],["moim","외국인 모임"],["test","OPIc·시험·내신"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rv=r=>`<article class="rv"><div class="stars">“</div><q>${esc(r[2])}</q><div class="who"><span>${esc(r[0])}</span><span>${r[1]} · 네이버</span></div></article>`;
+const $=id=>document.getElementById(id);
+$("homeRv").innerHTML=RV.slice(0,9).map(rv).join("");
+const drawRv=k=>{$("rvAll").innerHTML=RV.filter(r=>k==="all"||r[3].split(" ").includes(k)).map(rv).join("");document.querySelectorAll("#chips button").forEach(b=>b.classList.toggle("on",b.dataset.k===k))};
+$("chips").innerHTML=CH.map(c=>`<button data-k="${c[0]}">${c[1]}</button>`).join("");
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b)drawRv(b.dataset.k)});
+drawRv("all");
+const nw=n=>{const ext=/^http/.test(n[0]);return `<a class="nw" href="${n[0]}" ${ext?'target="_blank" rel="noopener"':''}><div class="im">${n[1]==="gym"?'<div class="gymart"><span class="patch y">PATCH</span><span class="patch p">ENGLISH GYM</span></div>':`<img src="${n[1]}" alt="" loading="lazy">`}</div><div class="bd"><small>${n[2]}</small><h3>${n[3]}</h3><p>${n[4]}</p></div></a>`};
+$("homeNews").innerHTML=NEWS.slice(0,3).map(nw).join("");
+$("allNews").innerHTML=NEWS.map(nw).join("");
+const sh=s=>`<a class="sh" href="${s[0]}" target="_blank" rel="noopener"><video src="a/${s[1]}.mp4" poster="a/${s[1]}.jpg" muted loop playsinline autoplay preload="metadata"></video><span>${s[2]}<br><small>유튜브에서 전체 보기 →</small></span></a>`;
+$("homeSh").innerHTML=SH.map(sh).join("")+`<a class="sh" href="https://patchclaude.github.io/patch-shadowing/" target="_blank" rel="noopener" style="background:var(--b);color:var(--k);display:flex;flex-direction:column;justify-content:center;padding:22px;gap:12px"><b class="en" style="font-size:28px;line-height:1.05">SHADOWING<br>APP</b><p style="margin:0;font-weight:600">수강생은 집에서도 앱으로 받아쓰기와 미믹킹을 이어서 해요.</p><b>앱 열기 →</b></a>`;
+$("dramaSh").innerHTML=SH.map(sh).join("");
+const fm=f=>{const inn=`<video src="a/out/${f[0]}p.mp4" poster="a/out/${f[0]}.jpg" muted loop playsinline autoplay preload="metadata"></video><span><small>${f[1]}${f[3]?' · 유튜브에서 보기 ↗':''}</small>${f[2]}</span>`;return f[3]?`<a class="fm" href="${f[3]}" target="_blank" rel="noopener">${inn}</a>`:`<button class="fm" data-f="${f[0]}" data-t="${f[1]} · ${f[2]}">${inn}</button>`};
+const hw=h=>`<div class="hw"><div class="im${["oyw","app"].includes(h[0])?" op":""}"><img src="a/hw/${h[0]}.jpg" alt="${h[1]} ${h[2]} 실제 자료" loading="lazy"></div><div class="bd"><small>${h[1]}</small><h3>${h[2]}</h3><p>${h[3]}</p></div></div>`;
+$("homeHw").innerHTML=HW.map(hw).join("");$("classHw").innerHTML=HW.map(hw).join("");
+$("homeSw").innerHTML=SWF.map(fm).join("");$("swSw").innerHTML=SWF.map(fm).join("");
+$("homeFilms").innerHTML=FILMS.map(fm).join("");$("swFilms").innerHTML=FILMS.map(fm).join("");
+const md=$("modal"),mv=$("mv");
+const closeM=()=>{mv.pause();mv.removeAttribute("src");mv.load();md.classList.remove("on")};
+document.addEventListener("click",e=>{const b=e.target.closest(".fm");if(!b||b.tagName==="A")return;mv.src=`a/out/${b.dataset.f}.mp4`;mv.poster=`a/out/${b.dataset.f}.jpg`;$("mt").textContent=b.dataset.t;md.classList.add("on");const p=mv.play();if(p)p.catch(()=>{});$("mx").focus()});
+$("mx").addEventListener("click",closeM);md.addEventListener("click",e=>{if(e.target===md)closeM()});addEventListener("keydown",e=>{if(e.key==="Escape"&&md.classList.contains("on"))closeM()});
+$("dramas").innerHTML=DR.map(d=>`<div class="card" style="padding:0;overflow:hidden"><div style="aspect-ratio:3/4;background:${d[2]?'#000':'var(--p)'};display:grid;place-items:center">${d[2]?`<img src="${d[2]}" alt="${d[0]} 장면" style="width:100%;height:100%;object-fit:cover" loading="lazy">`:'<span class="patch y">WONDER</span>'}</div><div style="padding:14px 16px"><h3 style="margin:0">${d[0]}</h3><span class="mut en" style="font-size:13px">${d[1]}</span></div></div>`).join("");
+$("faq").innerHTML=FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+document.querySelectorAll(".arrows").forEach(a=>{const s=$(a.dataset.for);const [p,n]=a.querySelectorAll("button");const step=()=>s.firstElementChild.offsetWidth+16;p.addEventListener("click",()=>s.scrollBy({left:-step(),behavior:"smooth"}));n.addEventListener("click",()=>s.scrollBy({left:step(),behavior:"smooth"}))});
+/* router */
+const pages=[...document.querySelectorAll(".page")].map(p=>p.dataset.page);
+const menu=$("menu"),bur=$("burger");
+const show=()=>{let h=location.hash.slice(1);if(!pages.includes(h))h="home";
+ document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.dataset.page===h));
+ document.querySelectorAll(".menu a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+h));
+ menu.classList.remove("open");bur.setAttribute("aria-expanded","false");
+ window.scrollTo(0,0);if(md.classList.contains("on"))closeM();
+ document.querySelectorAll(".page:not(.on) video").forEach(v=>v.pause());
+ document.querySelectorAll(".page.on video").forEach(v=>{const p=v.play();if(p)p.catch(()=>{})});
+ document.title=(h==="home"?"":(document.querySelector(`.menu a[href="#${h}"]`)?.textContent+" · "))+"패치잉글리시 · 대전 성인 영어회화";};
+addEventListener("hashchange",show);show();
+bur.addEventListener("click",()=>{const o=menu.classList.toggle("open");bur.setAttribute("aria-expanded",o)});
+}
+</script>
+</body>
+</html>
