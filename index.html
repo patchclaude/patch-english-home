@@ -293,11 +293,12 @@ footer nav a{display:block;text-decoration:none;padding:5px 0}
 .rules2 li{border-top:1px solid var(--line);padding-top:12px;font-size:15px}
 .rules2 li b{display:block;font-weight:800;margin-bottom:2px}
 .ink .rules2 li{border-color:#4a3e37}
-.todo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:22px}
+.todo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
 .todo div{background:var(--card);border:2px solid var(--k);border-radius:16px;padding:14px 16px;font-size:14px;color:var(--mut)}
 .todo b{display:block;font-size:16px;color:var(--ink);margin-bottom:4px}
+.todo i{display:inline-block;margin-top:8px;font-style:normal;font-size:12px;font-weight:700;border:1.5px solid currentColor;border-radius:99px;padding:1px 9px}
 .todo div.pt{background:var(--y);color:#4a3e37}.todo div.pt b{color:#231815}
-@media(max-width:900px){.todo{grid-template-columns:repeat(2,minmax(0,1fr))}.todo div.pt{grid-column:1/-1}}
+@media(max-width:900px){.todo{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.mem,.rules2{grid-template-columns:minmax(0,1fr)}}
 .yel .note,.cta .note{color:#5a4d44}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -733,13 +734,14 @@ footer nav a{display:block;text-decoration:none;padding:5px 0}
  </section>
  <section class="band alt">
   <div class="wrap">
-   <div class="head"><div><span class="tag">OPEN GYM · 오픈 짐</span><h2>와서 하고, 코치와 말해요</h2></div><p class="lead">숙제를 혼자 하기 어려웠다면, 오픈 짐에서 같이 해요. 테이블에서 각자 레벨에 맞는 미션을 하고, 한 명씩 원장님과 1:1 PT를 해요.</p></div>
+   <div class="head"><div><span class="tag">OPEN GYM · 오픈 짐</span><h2>와서 하고, 코치와 말해요</h2></div><p class="lead">숙제를 혼자 하기 어려웠다면, 오픈 짐에서 같이 해요. 테이블에서 각자 레벨에 맞는 미션(초급은 단어·문법·글쓰기·말하기, 초중급 이상은 단어·딕테이션·미믹킹·글쓰기·말하기)을 하고, 한 명씩 원장님과 1:1 PT를 해요.</p></div>
    <div class="todo">
-    <div><b>단어</b>암기하고 시험 보기</div>
-    <div><b>문법</b>교재 풀고 채점하기</div>
-    <div><b>글쓰기</b>주제를 받아 영어로 쓰기</div>
-    <div><b>말하기</b>쓴 글을 소리 내 말해 보기</div>
-    <div class="pt"><b>1:1 PT 10분</b>원장님과 대화 연습·미믹킹</div>
+    <div><b>단어</b>암기하고 시험 보기<i>모든 레벨</i></div>
+    <div><b>문법</b>교재 풀고 채점하기<i>초급</i></div>
+    <div><b>딕테이션·미믹킹</b>미드 장면 받아쓰고 따라 말하기<i>초중급 이상</i></div>
+    <div><b>글쓰기</b>주제를 받아 영어로 쓰기<i>모든 레벨</i></div>
+    <div><b>말하기</b>쓴 글을 소리 내 말해 보기<i>모든 레벨</i></div>
+    <div class="pt"><b>1:1 PT 10분</b>원장님과 대화 연습·미믹킹<i>한 명씩</i></div>
    </div>
    <h3 style="margin-top:48px;font-size:clamp(22px,2.6vw,30px)">MEMBERSHIP · 멤버십</h3>
    <div class="mem">
@@ -874,7 +876,7 @@ const FAQ=[
 ["OPIc이나 시험 준비도 되나요?","네. 시험 과정에 맞춘 커리큘럼으로 함께 준비해요. 맞춤 자료를 수업마다 만들어 드려요."],
 ["외국인 모임은 수강생만 가나요?","아니요. 당근 커뮤니티 ‘S'WITH'CH’에 가입하면 수강생이 아니어도 언어교환 모임에 참여할 수 있어요."],
 ["할인은 어떤 게 있어요?","대학생 20% 상시 할인, 오영완 챌린지 성공 시 매달 10% 추가 할인, 2개월 3%·3개월 5% 선납 할인이 있고 모두 함께 적용돼요."],
-["오픈 짐은 뭐예요?","정규 수업 말고 와서 단어·문법·글쓰기·말하기 미션을 하고 원장님과 1:1 PT 10분을 하는 시간이에요. 화요일 18:00·20:00, 금요일 10:00. BASIC은 주 1회 무료, BLACK은 주 최대 3회예요."],
+["오픈 짐은 뭐예요?","정규 수업 말고 와서 레벨별 미션(초급 단어·문법·글쓰기·말하기 / 초중급 이상 단어·딕테이션·미믹킹·글쓰기·말하기)을 하고 원장님과 1:1 PT 10분을 하는 시간이에요. 화요일 18:00·20:00, 금요일 10:00. BASIC은 주 1회 무료, BLACK은 주 최대 3회예요."],
 ["결석하면 수업료는 어떻게 돼요?","2027년 1월부터 수업료는 매달 같은 금액으로 매월 5일에 내요. BASIC은 결석·공휴일로 빠진 주에 오픈 짐을 1회 더 이용할 수 있고, BLACK은 공휴일로 정규 수업이 빠지면 1:1 대화 위주 40분 보강을 해 드려요. 출장·여행은 그 달 초에 미리 알려 주시면 빠지는 만큼 빼 드려요(1회 = 25%)."],
 ["주차할 수 있나요?","네, 무료 주차가 돼요. 갈마역에서 걸어서 5분 거리예요."]
 ];
